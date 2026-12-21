@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Paris",
+    "country": "França",
+    "continent": "Europa",
+    "description": "Descobre a cidade do amor, a Torre Eiffel e a cultura francesa.",
+    "price": 3000,
+    "duration": 4,
+    "category": "Cultura",
+    "emoji": "🗼",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Roma",
+    "country": "Itália",
+    "continent": "Europa",
+    "description": "Explora monumentos históricos, gastronomia italiana e paisagens incríveis.",
+    "price": 2500,
+    "duration": 4,
+    "category": "História",
+    "emoji": "🏛️",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Maldivas",
+    "country": "Maldivas",
+    "continent": "Ásia",
+    "description": "Relaxa em praias paradisíacas de areia branca e águas cristalinas.",
+    "price": 10000,
+    "duration": 7,
+    "category": "Praia",
+    "emoji": "🏝️",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Nova Iorque",
+    "country": "Estados Unidos",
+    "continent": "América",
+    "description": "Conhece a cidade que nunca dorme e os seus monumentos icónicos.",
+    "price": 6300,
+    "duration": 5,
+    "category": "Cidade",
+    "emoji": "🗽",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Tóquio",
+    "country": "Japão",
+    "continent": "Ásia",
+    "description": "Descobre uma combinação fascinante de tecnologia, tradição e cultura.",
+    "price": 8000,
+    "duration": 7,
+    "category": "Cultura",
+    "emoji": "🏯",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Madeira",
+    "country": "Portugal",
+    "continent": "Europa",
+    "description": "Explora montanhas, levadas e paisagens naturais deslumbrantes.",
+    "price": 2100,
+    "duration": 5,
+    "category": "Natureza",
+    "emoji": "⛰️",
+    "featured": false
+  }
+]
