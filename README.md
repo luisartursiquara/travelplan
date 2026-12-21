@@ -1,5 +1,5 @@
 
-# ✈️ TravelPlan — Planeador de Viagens
+# ✈️ TravelPlan — Planejador de Viagens
 
 ## Sobre o projeto
 
